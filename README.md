@@ -1,6 +1,6 @@
 # ⚠️ CuckCoded Project ⚠️
 
-<img src="https://raw.githubusercontent.com/Th3-A6add0n/ClearClipboardApp/main/assets/icon.svg" alt="ClearClipboardApp" height="60"> ClearClipboardApp — One-Click Clipboard Clearer for Windows
+# <img src="https://raw.githubusercontent.com/Th3-A6add0n/ClearClipboardApp/main/assets/icon.svg" alt="ClearClipboardApp" height="60"> ClearClipboardApp — One-Click Clipboard Clearer for Windows
 
 A tiny Windows system tray applet that clears your clipboard with a single
 left-click — the same action as **Settings → System → Clipboard → Clear
